@@ -1,0 +1,19 @@
+﻿# Never commit game data or build output
+*.scs
+analysis/
+extracted/
+bin/
+obj/
+target/
+build/
+*.bak*
+*.obj
+*.lib
+*.exp
+*.pdb
+*.dll
+lines/
+stops.json
+trips-v2.csv
+lines.csv
+PROJECT_STATE.md
